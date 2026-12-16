@@ -1,0 +1,205 @@
+.stage{position:relative;width:1440px;height:6522px;zoom:var(--s);overflow:hidden;background:#fff;line-height:normal}
+.anchor{position:absolute;left:0;width:1px;height:1px;pointer-events:none}
+
+/* positioning helpers */
+.p{position:absolute}
+.a{position:absolute;display:flex;align-items:center;justify-content:center} /* rotated/skewed wrappers */
+.a>*{flex:none}
+.cx{transform:translateX(-50%)}
+.crop{position:absolute;overflow:hidden;pointer-events:none}
+.crop>img{position:absolute}
+.r20{border-radius:20px}
+.op85{opacity:.85}
+.cover{object-fit:cover}
+.fill{width:100%;height:100%}
+
+/* type */
+.stk{font-family:var(--stack)} .pop{font-family:var(--pop)} .amo{font-family:var(--amo);font-weight:500}
+.w4{font-weight:400} .w5{font-weight:500} .w6{font-weight:600}
+.it{font-style:italic} .nw{white-space:nowrap} .tc{text-align:center}
+.navy{color:var(--navy)} .maroon{color:var(--maroon)} .cream{color:var(--cream)} .ink{color:var(--ink)} .white{color:#fff}
+.body{font:500 17px/25px var(--pop);color:var(--ink)}
+.body em{font-weight:600;font-style:italic}
+.hero-name{font-size:150px;color:var(--navy);text-align:center}
+.outline{
+  -webkit-text-stroke:var(--ow,3px) var(--o,var(--navy));
+  paint-order:stroke fill;
+}
+
+/* stars / bursts */
+.burst{position:relative}
+.burst>.in{position:absolute;inset:0 2.45% 9.55% 2.45%}
+.burst>.in2{position:absolute;inset:0 .76% 3.02% .76%}
+
+/* ---------- star shapes ---------- */
+.s8,.s5{display:block}
+
+.s8{clip-path:polygon(50% 0%, 56.9% 33.4%, 85.4% 14.6%, 66.6% 43.1%, 100% 50%, 66.6% 56.9%, 85.4% 85.4%, 56.9% 66.6%, 50% 100%, 43.1% 66.6%, 14.6% 85.4%, 33.4% 56.9%, 0% 50%, 33.4% 43.1%, 14.6% 14.6%, 43.1% 33.4%)}
+
+.s5{clip-path:polygon(50% 0%, 63.9% 35.2%, 100% 38.2%, 72.5% 63%, 80.9% 100%, 50% 80.2%, 19.1% 100%, 27.5% 63%, 0% 38.2%, 36.1% 35.2%)}
+
+/* ---------- star colors (estimated from your renders) ---------- */
+.c-mauve {background:rgba(92,31,46,.30)}   /* intro stars */
+.c-slate {background:rgba(27,42,61,.40)}   /* certificate + tools stars */
+.c-maroon{background:var(--maroon)}        /* folder stars */
+.c-sky{background:var(--sky)}   /* #a6bcc9 */
+.c-star-a{background:#EDE3C8} 
+
+/* polaroids, photo frames, tags */
+.polaroid{position:absolute;left:0;top:0;width:0;height:0}
+.frame{display:block;background:var(--sky);border-radius:5px}
+.shot{position:relative;overflow:hidden}
+.shot>i{position:absolute;inset:0;background:var(--bg,#d9d9d9);border-radius:var(--r,5px)}
+.tag{display:block;background:var(--maroon);border-radius:40px}
+
+.resume{position:absolute;left:729.47px;top:2012px;width:202px;height:41px;padding:8.5px 17.5px;border:1.5px solid rgba(27,42,61,.5);border-radius:8px;background:rgba(166,188,201,.2);font:400 16px/normal var(--stack);color:rgba(27,42,61,.7);white-space:nowrap}
+
+/* scrolling strips */
+.ticker{position:absolute;left:0;width:1440px;height:72px;overflow:hidden;background:var(--navy)}
+.ticker__track{display:flex;width:max-content;height:100%}
+.ticker__set{position:relative;flex:none;width:var(--period);height:100%}
+.ticker__set>span{position:absolute;top:var(--ty);transform:translateX(-50%);font:600 24px/normal var(--pop);color:var(--cream);white-space:nowrap;text-align:center}
+
+/* service cards */
+.svc{position:absolute;width:276.619px;height:299.057px}
+.svc__card{position:absolute;left:0;top:0;display:block;width:256.303px;height:280.933px;border-radius:5px;background:var(--bg)}
+.svc__title{font:600 19px/25px var(--pop);color:#fff;text-align:center;white-space:nowrap}
+.svc__desc{font:400 16px/18px var(--pop);color:#fff;width:194px}
+.pill{position:absolute;display:block;width:119px;height:34px;padding:8px 14px;border-radius:20px;background:rgba(166,188,201,.2);font:400 14px/18px var(--pop);color:var(--cream);white-space:nowrap}
+.svc__rot{
+  position:absolute;
+  left:0; top:0;
+  width:256.303px; height:280.933px;
+  transform:rotate(var(--rot,0deg));   /* rotates around the card's center */
+}
+
+/* floating post cards */
+.tile{position:relative;width:245px;height:268px;overflow:hidden}
+.tile--sm{width:244.216px;height:269.141px}
+.tile>i{position:absolute;left:0;top:0;width:245px;height:272px;border-radius:20px;background:#d9d9d9}
+
+/* folders */
+/* ---------- folders ---------- */
+.folder{
+  --fc:var(--sky);          /* folder color */
+  --lc:var(--navy);         /* label color */
+  position:absolute;display:block;
+  width:409px;height:322px;
+  cursor:pointer;
+}
+.folder--maroon{--fc:var(--maroon);--lc:var(--cream)}
+
+/* shared */
+.folder__back,.folder__front{position:absolute;left:0;width:409px;height:248px}
+
+/* ---------- back panel with inner-edge shading only ---------- */
+.folder__back{
+  top:0;
+  clip-path:path('M0 50 Q0 30 20 30 L185 30 C205 30 212 0 240 0 L389 0 Q409 0 409 20 L409 228 Q409 248 389 248 L20 248 Q0 248 0 228 Z');
+  background:
+    linear-gradient(85deg,  rgba(0,0,0,.14), transparent 70px),                                /* left inner edge  */
+    linear-gradient(-85deg, rgba(0,0,0,.14), transparent 60px),                                /* right inner edge */
+    var(--fc);
+}
+
+/* ---------- front flap: plain, no shadow ---------- */
+.folder__front{
+  top:74px;
+  background:var(--fc);
+  clip-path:path('M0 20 Q0 0 20 0 L145 0 C168 0 172 30 195 30 L389 30 Q409 30 409 50 L409 228 Q409 248 389 248 L20 248 Q0 248 0 228 Z');
+}
+
+/* gray inserts behind the cards (maroon folders only) */
+.folder__ins{position:absolute;border-radius:10px}
+.folder__ins--a{inset:15.22% 12.22% 45.34% 12.47%;background:var(--gray)}
+.folder__ins--b{inset:19.88% 8.07% 40.68% 8.07%;background:#d9d9d9}
+
+/* cards inside the folder */
+.fcard{position:absolute;height:127px;overflow:hidden;border-radius:10px}
+.fcard>i{position:absolute;inset:0;border-radius:10px;background:var(--bg)}
+.fcard .im{position:absolute;aspect-ratio:var(--ar)}
+.fcard .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* label */
+.folder b{
+  position:absolute;top:262px;height:31px;
+  font:600 24px/normal var(--stack);
+  text-align:center;white-space:nowrap;
+  color:var(--lc);
+}
+
+/* contact */
+.contact-line{position:absolute;left:452px;font:500 17px/normal var(--pop);color:var(--navy);white-space:nowrap}
+.contact-line b{font-weight:600}
+.chip{position:absolute;top:5898px;width:119px;height:34px;border-radius:7px;background:rgba(166,188,201,.3);font:400 14px/18px var(--pop);color:var(--navy)}
+.chip>span{position:absolute;top:8px;white-space:nowrap}
+.chip>img{position:absolute}
+
+/* "Turning Visions Into Visuals" background */
+.bg-blue{
+  position:absolute;
+  left:-12px; top:2592px;
+  width:1464px; height:1319px;
+  background:var(--sky);            /* #a6bcc9 */
+}
+
+/* "Creative Portfolio Highlights" curved background */
+.bg-cream{
+  position:absolute;
+  left:-34px; top:3301px;
+  width:1539px; height:2043px;
+  background:var(--cream);          /* #ede3c8 */
+  clip-path:path('M0 296 A1069 930 0 0 1 1539 275 L1539 2043 L0 2043 Z');
+}
+
+/* ---------- background images ---------- */
+.bg-hero-right,.bg-hero-left,.bg-about-right,.bg-about-left,.bg-contact{
+  position:absolute;
+  pointer-events:none;
+  background-repeat:no-repeat;
+}
+
+/* shorthand reads: position / size */
+.bg-hero-right{
+  left:724px; top:63px; width:716px; height:639px; opacity:.85;
+  background-image:url("../../assets/images/landing-page/them.jfif");
+  background-position:-161px -0.2px;
+  background-size:959px 641px;
+}
+.bg-hero-left{
+  left:0; top:62px; width:724px; height:640px; opacity:.85;
+  background-image:url("../../assets/images/landing-page/me.jfif");
+  background-position:-139.7px 0.3px;
+  background-size:980px 660px;
+}
+.bg-about-right{
+  left:722px; top:1421px; width:723px; height:1285px;
+  background-image:url("../../assets/images/landing-page/image 2.png");
+  background-position:center;
+  background-size:cover;
+}
+.bg-about-left{
+  left:0; top:1421px; width:723px; height:1171px;
+  background-image:url("../../assets/images/landing-page/image 1.png");
+  background-position:0 -0.1px;
+  background-size:723px 1285.3px;
+}
+.bg-contact{
+  left:0; top:5416px; width:1439px; height:791px;
+  background-image:url("../../assets/images/landing-page/download.png");
+  background-position:0 -77px;
+  background-size:1439px 2557.8px;
+}
+
+/* ---------- photo backgrounds (polaroids + about photos) ---------- */
+.ph{
+  display:block;
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+.ph-1 {background-image:url("../../assets/images/landing-page/screen 1.jfif")}
+.ph-2 {background-image:url("../../assets/images/landing-page/screen 2.jfif")}
+.ph-3 {background-image:url("../../assets/images/landing-page/screen 3.jfif")}
+.ph-a1{background-image:url("../../assets/images/landing-page/about me 1.jfif")}
+.ph-a2{background-image:url("../../assets/images/landing-page/about me 2.jfif")}

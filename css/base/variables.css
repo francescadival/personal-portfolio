@@ -1,0 +1,8 @@
+:root{
+  --navy:#1b2a3d; --maroon:#5c1f2e; --sky:#a6bcc9; --cream:#ede3c8;
+  --sand:#f4efe7; --ink:#1e1e1e; --gold:#f6e0b6; --gray:#888787;
+  --pop:'Poppins',sans-serif;
+  --stack:'Stack Sans Headline',sans-serif;
+  --amo:'Great Vibes',cursive;
+  --s:1; /* design scale, set by js/main.js (viewport width / 1440) */
+}

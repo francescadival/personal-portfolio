@@ -1,0 +1,131 @@
+/* scroll reveal (elements with data-reveal / data-draw) */
+.js [data-reveal]{opacity:0;translate:0 32px;transition:opacity .8s ease,translate .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js [data-reveal].is-visible{opacity:1;translate:0 0}
+.js [data-draw]{scale:0 1;transform-origin:left;transition:scale 1s ease;transition-delay:var(--d,0s)}
+.js [data-draw].is-visible{scale:1 1}
+.js .pop-in{opacity:0;scale:.6;transition:opacity .5s ease,scale .6s cubic-bezier(.3,1.6,.5,1);transition-delay:var(--d,0s)}
+.js .pop-in.is-visible{opacity:1;scale:1}
+
+/* scrolling strips */
+@keyframes marquee{to{transform:translateX(calc(var(--period) * -1))}}
+.ticker__track{animation:marquee var(--dur,20s) linear infinite}
+
+/* stars + floating pieces */
+@keyframes spin{to{rotate:360deg}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.spin{animation:spin 90s linear infinite}
+.float{animation:float 5s ease-in-out infinite;animation-delay:var(--d,0s)}
+
+/* hovers */
+.svc{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.svc:hover{transform:translateY(-10px)}
+ 
+/* Default State */
+.chip {
+  background-color: rgba(29, 43, 62, 0.12); /* Translucent tint on your white card */
+  color: var(--navy, #1d2b3e);
+  border: 1px solid rgba(29, 43, 62, 0.35);
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.chip img {
+  /* Default State */
+.chip {
+  background-color: #e6ebef;
+  color: var(--navy, #1d2b3e);
+  border: 1.5px solid #8b95a0;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Tints the white SVG icons to dark navy (#1d2b3e) in the default state */
+.chip img {
+  filter: brightness(0) saturate(100%) invert(14%) sepia(25%) saturate(1100%) hue-rotate(177deg) brightness(93%) contrast(92%);
+  transition: filter 0.25s ease;
+}
+
+/* Hovered & Clicked State */
+.chip:hover,
+.chip:active {
+  background-color: var(--navy, #1d2b3e);
+  color: #ffffff;
+  border-color: var(--navy, #1d2b3e);
+  box-shadow: 0 4px 12px rgba(29, 43, 62, 0.25);
+}
+
+/* Switches the icons back to pure white when hovered or clicked */
+.chip:hover img,
+.chip:active img {
+  filter: brightness(0) invert(1);
+}
+  
+}
+
+/* Hovered & Clicked State */
+.chip:hover,
+.chip:active {
+  background-color: var(--navy, #1d2b3e);
+  color: #ffffff;
+  border-color: var(--navy, #1d2b3e);
+  box-shadow: 0 4px 12px rgba(29, 43, 62, 0.25);
+}
+
+/* Turns your dark SVG <img> icons white on hover/click */
+.chip:hover img,
+.chip:active img {
+  filter: brightness(0) invert(1);
+}
+
+/* Default State (Glassmorphic) */
+.resume {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border-radius: 10px;
+  background-color: #e6ebef;
+  background-image: 135deg, rgba(29, 43, 62, 0.04) 0%;
+  color: #4c5664;
+  border: 1.5px solid #8b95a0;
+  font-weight: 500;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hovered & Clicked State (Solid Maroon) */
+.resume:hover,
+.resume:active {
+  background-color: var(--maroon, #5a222d);
+  color: #f6ecd9;
+  border-color: var(--maroon, #5a222d);
+  box-shadow: 0 6px 16px rgba(90, 34, 45, 0.35);
+}
+
+.card{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.card:hover{transform:scale(1.06)}
+.fc1,.fc2{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.folder:hover .fc1{transform:translateY(-22px) rotate(-2deg)}
+.folder:hover .fc2{transform:translateY(-12px) rotate(1.5deg)}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .js [data-reveal],.js [data-draw],.js .pop-in{opacity:1;translate:none;scale:none}
+}
+
+/* Default state: show dark icon, hide white icon */
+.chip .icon-dark {
+  display: block;
+}
+
+.chip .icon-light {
+  display: none;
+}
+
+/* Hover & click state: hide dark icon, show white icon */
+.chip:hover .icon-dark,
+.chip:active .icon-dark {
+  display: none;
+}
+
+.chip:hover .icon-light,
+.chip:active .icon-light {
+  display: block;
+}

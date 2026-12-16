@@ -1,0 +1,50 @@
+.footer{
+  position:absolute; left:0; top:6049px;
+  width:1440px; height:473px;
+  background:var(--maroon);
+  color:#fff;
+}
+.footer a{color:inherit;transition:color .25s,translate .25s}
+
+/* logo */
+.footer__logo{
+  position:absolute;
+  left:155px; top:46px;
+  width:124px; height:117px;
+  display:flex; align-items:center; justify-content:center;
+  border-radius:50%;
+  background:var(--sky);                       /* light blue fill */
+  border:3px solid var(--cream);               /* cream outline */
+  box-shadow:0 3px 10px rgba(0,0,0,.25);       /* soft shadow around the circle */
+  transition:rotate .5s cubic-bezier(.2,.7,.2,1);
+}
+.footer__logo span{
+  font-family:var(--amo);                      /* Great Vibes */
+  font-size:55px;
+  line-height:1;
+  color:var(--navy);
+  text-shadow:2px 3px 4px rgba(27,42,61,.35);
+}
+
+/* move each letter independently: translate: <x> <y> */
+.logo-f{translate:5px -10px}                    /* F sits higher */
+.logo-d{translate:-9px 18px}                    /* D sits lower */
+.footer__logo:hover{rotate:-6deg}
+
+/* name + role + bio */
+.footer__name{position:absolute;left:309.85px;top:53px;font:600 36px/36px var(--stack);white-space:nowrap}
+.footer__role{position:absolute;left:308.5px;top:132px;font:500 17px/22px var(--stack);color:var(--gold);white-space:nowrap}
+.footer__bio{position:absolute;left:308.3px;top:175px;font:400 16px/22.4px var(--pop);white-space:nowrap}
+.footer__bio b{font-weight:600}
+
+/* contact rows */
+.footer__contacts{position:absolute;left:322px;top:287px;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
+.footer__contacts a{display:flex;align-items:center;gap:9px;height:28px;font:400 16px/normal var(--pop);white-space:nowrap}
+.footer__ico{display:grid;place-items:center;width:28px;height:28px}
+.footer__contacts a:hover{color:var(--gold);translate:4px 0}
+
+/* navigation */
+.footer__nav{position:absolute;left:1063.5px;top:71px;display:flex;flex-direction:column;align-items:flex-start;gap:15px}
+.footer__nav-title{margin-bottom:2px;font:600 17px/22px var(--stack);color:var(--gold)}
+.footer__nav a{font:400 16px/22.4px var(--pop)}
+.footer__nav a:hover{color:var(--gold);translate:4px 0}

@@ -161,17 +161,14 @@
 
 /* shorthand reads: position / size */
 .bg-hero-right{
-  left:724px; top:63px; width:716px; height:639px; opacity:.85;
-  background-image:url("../../assets/images/landing-page/them.jfif");
-  background-position:-161px -0.2px;
-  background-size:959px 641px;
+  left:0; top:62px;
+  width:1440px; height:640px;
+  opacity:.85;
+  background-image:url("../../assets/images/landing-page/hero-section-bg.jfif");
+  background-size:cover;          /* fills the whole hero, crops the edges if needed */
+  background-position:center;
 }
-.bg-hero-left{
-  left:0; top:62px; width:724px; height:640px; opacity:.85;
-  background-image:url("../../assets/images/landing-page/me.jfif");
-  background-position:-139.7px 0.3px;
-  background-size:980px 660px;
-}
+
 .bg-about-right{
   left:722px; top:1421px; width:723px; height:1285px;
   background-image:url("../../assets/images/landing-page/image 2.png");
